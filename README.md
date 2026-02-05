@@ -89,9 +89,7 @@ Edit `crew.py` to change the topic:
 result = crew.kickoff(input={'topic': 'Your Topic Here'})
 ```
 
-## 📺 Default YouTube Channel
-
-The tool is configured to search content from **[@krishnaik06](https://www.youtube.com/@krishnaik06)** - a popular AI/ML education channel. 
+## 📺 YouTube Channel
 
 To change the channel, update `tools.py`:
 
