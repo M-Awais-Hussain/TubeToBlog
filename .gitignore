@@ -1,0 +1,29 @@
+# Environment variables
+.env
+
+# Virtual environment
+myenv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# CrewAI
+crewai-rag-tool.lock
+db/
+
+# IDE
+.vscode/
+.idea/
+
+# Output files
+*.md
+!README.md
+
+# OS files
+.DS_Store
+Thumbs.db
